@@ -1,0 +1,8 @@
+Este é um arquivo de teste para o sistema de hash SHA-256.
+
+Linha 1: O rato roeu a roupa do rei de Roma.
+Linha 2: A raposa e as uvas — nem todas as coisas valem o esforço.
+Linha 3: 1234567890 — números para variar o conteúdo.
+Linha 4: Caracteres especiais: !@#$%^&*()_+-=[]{}|;':,./<>?
+
+Fim do arquivo de teste.
